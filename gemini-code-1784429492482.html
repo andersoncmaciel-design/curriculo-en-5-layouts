@@ -513,7 +513,7 @@
             const nameInput = document.getElementById('input-name').value;
             const fileName = nameInput ? 'Resume_' + nameInput.replace(/\s+/g, '_') : 'Resume';
             const opt = {
-                margin:       10, // Creates a 10mm geometric safe margin on render output
+                margin:       0, // Creates a 10mm geometric safe margin on render output
                 filename:     fileName + '.pdf',
                 image:        { type: 'jpeg', quality: 0.98 },
                 html2canvas:  { scale: 2, useCORS: true },
